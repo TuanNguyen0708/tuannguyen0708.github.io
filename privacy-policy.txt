@@ -1,0 +1,38 @@
+PRIVACY POLICY
+Last Updated: November 30, 2026
+
+1. Introduction
+Kenh Video Manager ("we", "our", or "us") respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how we collect, use, and safeguard your information when you use our web application at https://tuannguyen0708.github.io/ ("the Service").
+
+2. Information We Collect
+When you connect your TikTok account and use Kenh Video Manager, we only collect the minimum data necessary to provide the Service, based on the permissions (scopes) you explicitly grant:
+- Basic Profile Information (via TikTok Login Kit): Your TikTok open ID, display name, and profile avatar to identify your account within our dashboard.
+- Content Data (via TikTok Content Posting API): Video files, captions, and publishing preferences that you voluntarily upload or configure to schedule and publish to your TikTok account.
+- Authentication Tokens: OAuth access and refresh tokens provided by TikTok to execute authorized actions on your behalf.
+
+3. How We Use Your Information
+We use the collected information strictly to:
+- Authenticate your identity and display your profile within Kenh Video Manager.
+- Process, schedule, and publish your videos directly to your TikTok account upon your instruction.
+- Maintain, troubleshoot, and improve the functionality and security of the Service.
+
+4. Data Storage and Security
+- We implement reasonable technical and organizational measures to protect your authentication tokens and uploaded content from unauthorized access.
+- Video files uploaded for publishing are processed solely for transmission to TikTok and are not permanently stored or shared publicly by us.
+- We do NOT sell, rent, or trade your personal data or TikTok user information to third parties.
+
+5. Third-Party Services (TikTok API Services)
+Our Service integrates with official TikTok APIs. Your use of TikTok features through our Service is also governed by TikTok's Privacy Policy (https://www.tiktok.com/legal/privacy-policy).
+
+6. Data Retention and Your Rights
+- You can disconnect your TikTok account and revoke our access at any time via your TikTok app settings (Settings and privacy > Security and permissions > Apps and services).
+- Upon revocation or upon your request, we will delete your stored authentication tokens and associated account data from our system.
+
+7. Children's Privacy
+The Service is not intended for individuals under the age of 13 (or the applicable minimum age in your jurisdiction). We do not knowingly collect personal information from children.
+
+8. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated "Last Updated" date.
+
+9. Contact Us
+If you have any questions about this Privacy Policy or wish to request data deletion, please contact us at: tuannguyen0708@gmail.com
