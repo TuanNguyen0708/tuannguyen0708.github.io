@@ -1,37 +1,32 @@
-Terms of Service
+TERMS OF SERVICE
+Last Updated: November 30, 2026
 
-Effective Date: [DATE]
+1. Acceptance of Terms
+By accessing or using Kenh Video Manager ("the Service"), available at https://tuannguyen0708.github.io/, you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the Service.
 
-1. Introduction
-Welcome to [YOUR_APP_NAME]. By accessing or using our application, you agree to be bound by these Terms of Service.
+2. Description of Service
+Kenh Video Manager is a web-based tool designed to help content creators schedule, manage, and publish short-form videos directly to their authorized TikTok accounts using official TikTok APIs.
 
-2. Use of Service
-You agree to use the application only for lawful purposes and in compliance with all applicable laws and TikTok policies.
+3. User Accounts and TikTok Authorization
+- To use the Service, you must authenticate using your valid TikTok account via TikTok Login Kit.
+- You are responsible for maintaining the security of your account credentials and for all activities that occur under your account.
+- You may revoke the Service's access to your TikTok account at any time through your TikTok account security settings.
 
-3. Content Responsibility
-Users are solely responsible for the content they upload, publish, or distribute using the application.
+4. User Content and Conduct
+- You retain all ownership rights to the videos, captions, and other content you upload or publish through the Service.
+- You agree not to use the Service to upload, schedule, or distribute any content that violates TikTok's Terms of Service, Community Guidelines, or any applicable laws and regulations (including copyright and intellectual property laws).
 
-Users must ensure that they own the content or have obtained all necessary rights, licenses, and permissions.
+5. Intellectual Property
+All software, interface designs, and branding associated with Kenh Video Manager (excluding user-generated content and TikTok trademarks) are the property of the Service operator.
 
-The application does not support or encourage uploading copyrighted content without proper authorization.
+6. Disclaimer of Warranties
+The Service is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, either express or implied. We do not guarantee uninterrupted access or that the Service will be free of errors.
 
-4. Prohibited Activities
-Users may not:
-- Upload content that violates intellectual property rights
-- Use the service for spam or abusive behavior
-- Violate TikTok’s Terms of Service or Community Guidelines
+7. Limitation of Liability
+To the maximum extent permitted by law, Kenh Video Manager shall not be liable for any indirect, incidental, special, or consequential damages resulting from your use of or inability to use the Service, including any issues arising from third-party API changes or account restrictions on TikTok.
 
-5. Service Availability
-We reserve the right to modify, suspend, or discontinue the service at any time without notice.
+8. Changes to Terms
+We reserve the right to update or modify these Terms at any time. Continued use of the Service after any changes constitutes your acceptance of the revised Terms.
 
-6. Limitation of Liability
-We are not responsible for any damages resulting from the use of the application or violations committed by users.
-
-7. Termination
-We reserve the right to suspend or terminate access if users violate these terms.
-
-8. Privacy
-Please refer to our Privacy Policy for information on how we collect and use data.
-
-9. Contact
-If you have any questions, contact us at: [YOUR_EMAIL]
+9. Contact Information
+If you have any questions regarding these Terms of Service, please contact us at: tuannguyen0708@gmail.com
